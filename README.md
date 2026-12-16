@@ -1,33 +1,41 @@
 <!-- Banner -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Gustavo%20Ramos&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Python%20Developer%20%E2%80%A2%20Automation%20%E2%80%A2%20Data%20%E2%80%A2%20AI%20%E2%80%A2%20Fullstack&descSize=18&descAlignY=58&descColor=c0caf5" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Gustavo%20Ramos&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=.NET%20Backend%20Developer%20%E2%80%A2%20C%23%20%E2%80%A2%20SQL%20%E2%80%A2%20Integrations&descSize=18&descAlignY=58&descColor=c0caf5" width="100%"/>
 </div>
 
 <!-- About -->
 
 ### 👋 About me
 
-- 🐍 Python developer focused on **automation, data pipelines and AI**, with hands-on production experience (built ETL/data pipelines and system integrations using Python, SQL, n8n and Docker).
-- 🌐 Also a **fullstack web** dev — React, Next.js and Tailwind on the front, Python/Node APIs on the back.
-- 🎓 Information Systems student at **UFSC** (Florianópolis, Brazil), graduating 2028.
-- 💡 I like writing code that solves **real-world problems**.
-- 📫 Reach me: **gustavohcramos@gmail.com**
+- ⚙️ **.NET backend developer**: I build the integrations that make ERPs, databases and APIs work together, in C# against Oracle and SAP HANA.
+- 🧱 OOP and SOLID in practice, with unit and integration tests.
+- 🌐 Moving toward **full-stack**: Blazor in a Microsoft full-stack certification (course 1 of 12 done), React and Next.js in freelance and open source work.
+- 🎓 Information Systems at **UFSC** (Florianópolis, Brazil). Fluent English, exchange in Toronto.
+- 🐍 Before .NET: data automation with Python, SQL and n8n.
+- 📫 Reach me: **contato.gustavohcramos@gmail.com**
 
 ### 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SAP HANA](https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+### 📌 Featured
+
+- **[MyUFSC](https://github.com/maguila-gus25/MyUFSC)**: open source course-enrollment planner used by UFSC students. 102 of my commits: fixed the course dependency tree and worked on the semester plan generator (no time clashes, prerequisites in order, shortest path to graduation, chosen shifts). Next.js · TypeScript
+- **[SalesWebMvc](https://github.com/maguila-gus25/SalesWebMvc)**: ASP.NET Core MVC sales app with Entity Framework. C#
+- **[Portfolio](https://gustavo-portifolio-teal.vercel.app/)**: my projects, with code
 
 ### 📊 GitHub Stats
 
